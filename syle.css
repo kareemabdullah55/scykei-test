@@ -1,0 +1,276 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #000000;
+  line-height: 1.6;
+}
+
+/* Navigation */
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #000000;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+header nav ul li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+header nav ul li a:hover {
+  color: #310ac8;
+}
+
+header nav img {
+  width: 60px;
+  border-radius: 50%;
+}
+
+/* Logo Section */
+.logo {
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(to bottom, #ffffff, #f5f5f5);
+}
+
+.logo img {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.logo h1 {
+  font-size: 2.5rem;
+  color: #310ac8;
+  margin-bottom: 10px;
+}
+
+.logo h2, .logo h3, .logo h6 {
+  color: #333;
+}
+
+/* Brand Message */
+.brand-message {
+  text-align: center;
+  padding: 40px 20px;
+  background: #310ac8;
+  color: #ffffff;
+}
+
+.brand-message h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+/* Section Style */
+section.user {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+section.user h1 {
+  color: #310ac8;
+  margin-bottom: 20px;
+}
+
+section.user img {
+  width: 100%;
+  max-width: 100%;
+  margin-top: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.15);
+}
+
+/* PDF Section */
+.pdf-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 50px 20px;
+  background: #f9f9f9;
+}
+
+.pdf-preview {
+  position: relative;
+  width: 200px;
+  transition: transform 0.3s;
+}
+
+.pdf-preview img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+}
+
+.pdf-preview:hover {
+  transform: translateY(-10px);
+}
+
+.pdf-preview .overlay {
+  position: absolute;
+  bottom: 0;
+  background: rgba(49,10,200,0.8);
+  width: 100%;
+  text-align: center;
+  padding: 10px;
+  color: white;
+  border-radius: 0 0 10px 10px;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.pdf-preview:hover .overlay {
+  opacity: 1;
+}
+
+/* Sliders */
+.image-slider-wrapper {
+  overflow: hidden;
+  margin-top: 30px;
+}
+
+.image-slider {
+  display: flex;
+  gap: 30px;
+  animation: slide 18s infinite linear;
+}
+
+.image-slider img {
+  width: 250px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+
+@keyframes slide {
+  0% { transform: translateX(0); }
+  50% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+
+/* Footer Style */
+.new-users {
+  background: #000000;
+  color: #ffffff;
+  padding: 60px 30px;
+  text-align: center;
+}
+
+.new-users h1, .new-users h2 {
+  color: #310ac8;
+  margin-bottom: 20px;
+}
+/* Responsive Design */
+
+/* Tablets */
+@media (max-width: 992px) {
+  header nav {
+    padding: 15px 20px;
+  }
+
+  header nav ul {
+    gap: 15px;
+  }
+
+  .logo h1 {
+    font-size: 2rem;
+  }
+
+  section.user {
+    padding: 40px 20px;
+  }
+
+  .pdf-section {
+    gap: 15px;
+  }
+
+  .pdf-preview {
+    width: 150px;
+  }
+
+  .image-slider img {
+    width: 180px;
+  }
+}
+
+/* Mobiles */
+@media (max-width: 768px) {
+  header nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  header nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .logo {
+    padding: 30px 10px;
+  }
+
+  .logo h1 {
+    font-size: 1.8rem;
+  }
+
+  section.user h1 {
+    font-size: 1.5rem;
+  }
+
+  .pdf-preview {
+    width: 100%;
+    max-width: 250px;
+  }
+
+  .image-slider {
+    gap: 15px;
+  }
+
+  .image-slider img {
+    width: 150px;
+  }
+
+  .brand-message h1 {
+    font-size: 1.5rem;
+  }
+}
+
+/* Small Mobiles */
+@media (max-width: 480px) {
+  header nav {
+    padding: 10px;
+  }
+
+  .logo h1 {
+    font-size: 1.5rem;
+  }
+
+  .pdf-preview {
+    width: 100%;
+    max-width: 200px;
+  }
+
+  .image-slider img {
+    width: 120px;
+  }
+
+  .new-users h1, .new-users h2 {
+    font-size: 1.2rem;
+  }
+}
